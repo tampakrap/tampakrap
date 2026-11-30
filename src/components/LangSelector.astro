@@ -1,0 +1,27 @@
+---
+const languages = [
+    {code: "en", label: "EN"},
+    {code: "cs", label: "CZ"},
+    {code: "el", label: "GR"},
+];
+
+const currentLocale = Astro.currentLocale ?? "en";
+const currentPath = Astro.url.pathname;
+
+// Remove the existing locale prefix
+const pathWithoutLocale = currentPath.replace(/^\/(en|cs|el)(?=\/|$)/, "");
+---
+
+<nav aria-label="Language selector" class="language-selector">
+    {languages.map(({code, label}) => (
+        <a
+            href={`/${code}${pathWithoutLocale || "/"}`}
+            lang={code}
+            hreflang={code}
+            aria-current={currentLocale === code ? "page" : undefined}
+            class:list={{active: currentLocale === code}}
+        >
+            {label}
+        </a>
+    ))}
+</nav>

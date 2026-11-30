@@ -1,0 +1,17 @@
+{
+    "name": "Varsamis Karavarsamis",
+    "role": "AI Platform Engineer",
+    "intro": "Vítejte na mém osobním webu.",
+    "about": "O mně",
+    "experience": "Pracovní zkušenosti",
+    "education": "Vzdělání",
+    "skills": "Dovednosti",
+    "contact": "Kontakt",
+    "downloadCV": "Stáhnout životopis",
+    "links": {
+        "home": "Domu",
+        "about": "O mně",
+        "experience": "Zkušenosti",
+        "contact": "Kontakt"
+    }
+}

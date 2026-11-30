@@ -1,0 +1,28 @@
+---
+import LangSelector from "../components/LangSelector.astro";
+import Navbar from "../components/Navbar.astro";
+import Home from "../components/Home.astro";
+import Experience from "../components/Experience.astro";
+import About from "../components/About.astro";
+import Contact from "../components/Contact.astro";
+
+const currentLocale = Astro.currentLocale ?? "en";
+const {data} = Astro.props;
+---
+
+<html lang={currentLocale}>
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{data.name}</title>
+    </head>
+    <Navbar data={data} />
+    <Home data={data} />
+    <About data={data} />
+    <Experience data={data} />
+    <Contact data={data} />
+</html>

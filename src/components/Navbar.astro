@@ -1,0 +1,16 @@
+---
+import LangSelector from "./LangSelector.astro";
+const currentLocale = Astro.currentLocale ?? "en";
+
+const {data} = Astro.props;
+---
+
+<div>
+    <nav>
+        <a href={"/" + currentLocale}>{data.links.home}</a>
+        <a href="#about">{data.links.about}</a>
+        <a href="#experience">{data.links.experience}</a>
+        <a href="#contact">{data.links.contact}</a>
+    </nav>
+    <LangSelector />
+</div>

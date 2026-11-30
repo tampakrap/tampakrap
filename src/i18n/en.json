@@ -1,0 +1,17 @@
+{
+    "name": "Varsamis Karavarsamis",
+    "role": "AI Platform Engineer",
+    "intro": "Welcome to my personal website.",
+    "about": "About me",
+    "experience": "Work experience",
+    "education": "Education",
+    "skills": "Skills",
+    "contact": "Contact",
+    "downloadCV": "Download CV",
+    "links": {
+        "home": "Home",
+        "about": "About",
+        "experience": "Exerience",
+        "contact": "Contact"
+    }
+}
