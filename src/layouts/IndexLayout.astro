@@ -44,5 +44,28 @@ const {data} = Astro.props;
             <Contact data={data} />
         </main>
         <MyFooter />
+
+        <button type="button" class="to-top" id="to-top" aria-label="Back to top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 15l-6-6-6 6"></path>
+            </svg>
+        </button>
+
+        <script is:inline>
+            (() => {
+                const btn = document.getElementById("to-top");
+                if (!btn) return;
+                const onScroll = () => {
+                    btn.classList.toggle("is-visible", window.scrollY > 400);
+                };
+                window.addEventListener("scroll", onScroll, {passive: true});
+                onScroll();
+                btn.addEventListener("click", () => {
+                    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                    window.scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
+                });
+            })();
+        </script>
     </body>
 </html>
