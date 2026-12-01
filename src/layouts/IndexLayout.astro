@@ -20,10 +20,14 @@ const {data} = Astro.props;
         <meta name="generator" content={Astro.generator} />
         <title>{data.name}</title>
     </head>
-    <Navbar data={data} />
-    <Home data={data} />
-    <About data={data} />
-    <Experience data={data} />
-    <Contact data={data} />
-    <MyFooter />
+    <body>
+        <Navbar data={data} />
+        <main>
+            <Home data={data} />
+            <About data={data} />
+            <Experience data={data} />
+            <Contact data={data} />
+        </main>
+        <MyFooter />
+    </body>
 </html>

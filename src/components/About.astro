@@ -9,10 +9,10 @@ const {data} = Astro.props;
 ---
 
 <section id="about">
-    <body>
+    <div class="container">
         <h1>{data.about.h1}</h1>
         {data.about.p.map((text) => (
             <p>{text}</p>
         ))}
-    </body>
+    </div>
 </section>

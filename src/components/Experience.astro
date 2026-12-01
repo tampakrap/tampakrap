@@ -10,7 +10,7 @@ const {data} = Astro.props;
 ---
 
 <section id="experience">
-    <body>
+    <div class="container">
         <h1>{data.experience.h1}</h1>
         {data.experience.p.map((text) => (
             <p>{text}</p>
@@ -32,5 +32,5 @@ const {data} = Astro.props;
         {data.education.p.map((text) => (
             <p>{text}</p>
         ))}
-    </body>
+    </div>
 </section>

@@ -5,12 +5,15 @@ const currentLocale = Astro.currentLocale ?? "en";
 const {data} = Astro.props;
 ---
 
-<div>
-    <nav>
+<header class="site-header">
+    <a href={"/" + currentLocale} class="brand" aria-label="Home">
+        <img src="/favicon-512x512.png" alt="VK" width="36" height="36" />
+    </a>
+    <nav class="site-nav">
         <a href={"/" + currentLocale}>{data.links.home}</a>
         <a href="#about">{data.links.about}</a>
         <a href="#experience">{data.links.experience}</a>
         <a href="#contact">{data.links.contact}</a>
     </nav>
     <LangSelector />
-</div>
+</header>
