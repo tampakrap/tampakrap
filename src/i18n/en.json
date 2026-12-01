@@ -1,12 +1,12 @@
 {
     "name": "Varsamis Karavarsamis",
     "role": "AI Platform Engineer",
-    "intro": "Welcome to my personal website.",
+    "intro": "Hi! I’m Varsamis Karavarsamis — an AI Platform Engineer based in Prague and originally from Thessaloniki, Greece. Over nearly two decades in tech, I’ve bridged software development, SRE, and DevOps to automate complex infrastructure and build scalable, self-healing platforms — now focused on Kubernetes and on-premises AI systems.",
     "about": {
         "h1": "About me",
         "p": [
-            "I’m a computer engineer with a passion for building reliable systems and solving real-world problems through software. My roots are in Thessaloniki, Greece. Since 2014, I’ve been based in Prague, Czech Republic — a city that has become both my professional base and my family's home.",
-            "I consider myself a generalist with depth — someone who enjoys digging into the details of systems architecture while also seeing the bigger picture. My work spans software development, infrastructure automation, systems design, DevOps practices, and cloud-native technologies. I’ve worked in large organizations like Amazon and Medallia, where I led projects with impact across global teams, and as of June 2025, I’m continuing my journey at SUSE Linux as a Platform Engineer.",
+            "I’m a computer engineer with a passion for building reliable systems and solving real-world problems through software. Prague is more than my professional base — it’s the city where my family and I have made our home.",
+            "I consider myself a generalist with depth — someone who enjoys digging into the details of systems architecture while also seeing the bigger picture. I’ve worked in large organizations like Amazon and Medallia, where I led projects with impact across global teams, and today I’m at SUSE Linux as an AI Platform Engineer.",
             "I’m a strong believer in collaboration, simplicity, and continuous learning. I enjoy working in environments that value clarity, ownership, and good engineering practices. I thrive when solving complex technical problems that need thoughtful design and clean implementation — whether that’s deploying infrastructure at scale or writing tools that improve team workflows.",
             "Outside of work, I’m a hands-on person. I enjoy gardening, cooking, and spending quality time with my daughter. Whether I’m debugging code or growing tomatoes, I find satisfaction in watching things grow and improve over time."
         ]
@@ -19,7 +19,61 @@
             "At Medallia, I took on a leading role in Site Reliability Engineering. I designed and developed automation solutions that replaced manual, unscalable processes and helped introduce intelligent alerting and self-healing systems that saved thousands of engineering hours. My work impacted teams across the organization, and I was often at the forefront of driving Agile practices from the ground up.",
             "From June 2025 to October 2026, I continued my path at SUSE Linux as a Platform Engineer, focusing on open-source infrastructure, Kubernetes, and GitOps-based delivery. My core strengths included Python development, DevOps tooling, cloud-native architecture, and building reliable systems that scale.",
             "Starting November 2026, I transitioned into the role of AI Platform Engineer at SUSE Linux, designing and implementing on-premises AI infrastructure. My work focuses on deploying multi-environment n8n automation setups (dev, staging, prod), managing vLLM inference instances, and architecting the underlying systems required to host our own models internally."
-        ]
+        ],
+        "timeline": {
+            "h1": "Timeline",
+            "details": [
+                {
+                    "period": "November 2026 - Today",
+                    "companyName": "SUSE Linux",
+                    "companyLink": "https://www.suse.com/",
+                    "title": "AI Platform Engineer",
+                    "description": "Designing and implementing on-premises AI infrastructure, deploying multi-environment n8n setups (dev, staging, prod) and vLLM instances for internal model hosting."
+                },
+                {
+                    "period": "June 2025 - October 2026",
+                    "companyName": "SUSE Linux",
+                    "companyLink": "https://www.suse.com/",
+                    "title": "Platform Engineer",
+                    "description": "Evolved and scaled internal Kubernetes platforms built on Rancher, RKE2, and Harvester while driving GitOps adoption with Fleet and Terraform."
+                },
+                {
+                    "period": "August 2024 - May 2025",
+                    "companyName": "Medallia",
+                    "companyLink": "https://www.medallia.com/",
+                    "title": "Senior Staff Site Reliability Engineer",
+                    "description": "Architected self-healing preventive monitoring systems and scaled enterprise automation frameworks, saving 1,000+ engineering hours."
+                },
+                {
+                    "period": "March 2022 - June 2024",
+                    "companyName": "Medallia",
+                    "companyLink": "https://www.medallia.com/",
+                    "title": "Staff Site Reliability Engineer",
+                    "description": "Led reliability engineering, CI/CD modernization, and Agile delivery practices for flagship high-traffic web applications."
+                },
+                {
+                    "period": "December 2020 - February 2022",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "System Development Engineer",
+                    "description": "Built large-scale network automation, configuration management, and change validation tooling for Amazon's global Fulfillment Center fleet."
+                },
+                {
+                    "period": "June 2018 - November 2020",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "System Engineer",
+                    "description": "Automated infrastructure operations, firmware integrity checks, and standardized operational audits across distributed datacenter environments."
+                },
+                {
+                    "period": "December 2014 - May 2018",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "Information Technology Engineer",
+                    "description": "Joined as Amazon's first technical hire in Prague, launching datacenter infrastructure and core IT operations for regional Fulfillment Centers."
+                }
+            ]
+        }
     },
     "education": {
         "h1": "Education",

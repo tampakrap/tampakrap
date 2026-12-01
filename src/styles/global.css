@@ -418,6 +418,106 @@ p {
 }
 
 /* -------------------------------------------------------------------------- */
+/* Timeline                                                                   */
+/* -------------------------------------------------------------------------- */
+
+.timeline {
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    position: relative;
+}
+
+/* The vertical rail running down the left of the entries */
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 5px;
+    width: 1px;
+    background: var(--color-border-strong);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 28px 28px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+/* The node marker on the rail */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--chrome);
+    box-shadow: 0 0 0 3px var(--color-bg);
+}
+
+.timeline-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2px 16px;
+}
+
+.timeline-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 1.02rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--color-text);
+}
+
+.timeline-company {
+    flex: 0 0 auto;
+    text-align: right;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid transparent;
+    transition: color var(--transition), border-color var(--transition);
+    white-space: nowrap;
+}
+
+.timeline-company:hover {
+    color: var(--color-text-strong);
+    border-bottom-color: currentColor;
+}
+
+.timeline-period {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--color-text-dim);
+}
+
+.timeline-desc {
+    margin: 0.5rem 0 0;
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+}
+
+@media (max-width: 600px) {
+    /* Let the company name drop below the title on narrow screens. */
+    .timeline-company {
+        flex-basis: 100%;
+        text-align: left;
+    }
+}
+
+/* -------------------------------------------------------------------------- */
 /* Contact / social links                                                     */
 /* -------------------------------------------------------------------------- */
 

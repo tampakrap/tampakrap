@@ -1,12 +1,12 @@
 {
     "name": "Varsamis Karavarsamis",
     "role": "AI Platform Engineer",
-    "intro": "Vítejte na mém osobním webu.",
+    "intro": "Ahoj! Jsem Varsamis Karavarsamis — AI Platform Engineer působící v Praze, původem ze Soluně v Řecku. Během téměř dvou desetiletí v IT propojuji vývoj softwaru, SRE a DevOps při automatizaci komplexní infrastruktury a tvorbě škálovatelných, samoopravných platforem — dnes se zaměřením na Kubernetes a on-premises AI systémy.",
     "about": {
         "h1": "O mně",
         "p": [
-            "Jsem počítačový inženýr s vášní pro budování spolehlivých systémů a řešení praktických problémů pomocí softwaru. Pocházím ze Soluně v Řecku, kde jsem vystudoval informatiku. Od roku 2014 žiji v Praze, která se stala mým profesním zázemím i domovem pro mou rodinu.",
-            "Považuji se za generalistu s hloubkou — někoho, kdo rád pracuje s detaily architektury systémů, ale zároveň chápe širší souvislosti. Moje práce zahrnuje vývoj softwaru, automatizaci infrastruktury, návrh systémů, DevOps a cloud-native technologie. Pracoval jsem ve velkých firmách jako Amazon a Medallia, kde jsem vedl projekty s dopadem na globální týmy. Od června 2025 pokračuji jako Platform Engineer ve společnosti SUSE Linux.",
+            "Jsem počítačový inženýr s vášní pro budování spolehlivých systémů a řešení praktických problémů pomocí softwaru. Praha není jen mým profesním zázemím — je to místo, kde jsme si s rodinou vytvořili domov.",
+            "Považuji se za generalistu s hloubkou — někoho, kdo rád pracuje s detaily architektury systémů, ale zároveň chápe širší souvislosti. Pracoval jsem ve velkých firmách jako Amazon a Medallia, kde jsem vedl projekty s dopadem na globální týmy, a dnes působím ve společnosti SUSE Linux jako AI Platform Engineer.",
             "Věřím ve spolupráci, jednoduchost a neustálé učení. Rád pracuji v prostředí, kde se cení jasnost, odpovědnost a dobré inženýrské návyky. Nejlépe se cítím při řešení složitých technických problémů, které vyžadují promyšlený návrh a čistou implementaci — ať už jde o nasazení infrastruktury ve velkém měřítku nebo vývoj nástrojů pro zefektivnění týmové práce.",
             "Mimo práci jsem praktický člověk. Baví mě zahradničení, vaření a čas strávený s dcerou. Ať už ladím kód nebo pěstuji rajčata, mám rád ten proces pozorování, jak se věci postupně zlepšují."
         ]
@@ -19,7 +19,61 @@
             "Ve společnosti Medallia jsem převzal vedoucí roli v oblasti Site Reliability Engineeringu. Navrhoval a vyvíjel jsem automatizační řešení, která nahradila manuální, neškálovatelné procesy, a pomáhal zavádět inteligentní alerting a samoopravné systémy, jež ušetřily tisíce hodin práce. Má práce ovlivnila týmy napříč celou organizací a často jsem stál v čele zavádění agilních postupů od samých základů.",
             "Od června 2025 do října 2026 jsem pokračoval ve své dráze v SUSE Linux jako Platform Engineer se zaměřením na open-source infrastrukturu, Kubernetes a nasazování založené na GitOps. Mezi mé hlavní silné stránky patřil vývoj v Pythonu, DevOps nástroje, cloud-native architektura a budování spolehlivých, škálovatelných systémů.",
             "Od listopadu 2026 jsem v SUSE Linux přešel na pozici AI Platform Engineer, kde navrhuji a implementuji on-premises AI infrastrukturu. Zaměřuji se na nasazování víceprostředových automatizačních řešení n8n (dev, staging, prod), správu inferenčních instancí vLLM a architekturu systémů potřebných pro interní hostování našich vlastních modelů."
-        ]
+        ],
+        "timeline": {
+            "h1": "Timeline",
+            "details": [
+                {
+                    "period": "Listopad 2026 - Současnost",
+                    "companyName": "SUSE Linux",
+                    "companyLink": "https://www.suse.com/",
+                    "title": "AI Platform Engineer",
+                    "description": "Návrh a implementace on-premises AI infrastruktury, nasazení víceprostředových instalací n8n (dev, staging, prod) a instancí vLLM pro interní hostování modelů."
+                },
+                {
+                    "period": "Červen 2025 - Říjen 2026",
+                    "companyName": "SUSE Linux",
+                    "companyLink": "https://www.suse.com/",
+                    "title": "Platform Engineer",
+                    "description": "Rozvoj a škálování interních Kubernetes platforem postavených na Rancher, RKE2 a Harvester a zavádění GitOps pomocí Fleet a Terraform."
+                },
+                {
+                    "period": "Srpen 2024 - Květen 2025",
+                    "companyName": "Medallia",
+                    "companyLink": "https://www.medallia.com/",
+                    "title": "Senior Staff Site Reliability Engineer",
+                    "description": "Architektura samoopravných systémů preventivního monitoringu a škálování automatizačních frameworků s úsporou přes 1 000 hodin práce."
+                },
+                {
+                    "period": "Březen 2022 - Červen 2024",
+                    "companyName": "Medallia",
+                    "companyLink": "https://www.medallia.com/",
+                    "title": "Staff Site Reliability Engineer",
+                    "description": "Vedení reliability engineeringu, modernizace CI/CD a zavádění Agile procesů pro klíčové vysoce vytížené webové aplikace."
+                },
+                {
+                    "period": "Prosinec 2020 - Únor 2022",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "System Development Engineer",
+                    "description": "Vývoj rozsáhlé síťové automatizace, configuration managementu a nástrojů pro validaci změn v globální síti distribučních center Amazonu."
+                },
+                {
+                    "period": "Červen 2018 - Listopad 2020",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "System Engineer",
+                    "description": "Automatizace provozu infrastruktury, kontrola integrity firmwaru a standardizace provozních auditů napříč distribuovanými datacentry."
+                },
+                {
+                    "period": "Prosinec 2014 - Květen 2018",
+                    "companyName": "Amazon",
+                    "companyLink": "https://www.amazon.com/",
+                    "title": "Information Technology Engineer",
+                    "description": "První technický zaměstnanec Amazonu v Praze, odpovědný za spuštění datacenter a klíčové IT infrastruktury pro regionální distribuční centra."
+                }
+            ]
+        }
     },
     "education": {
         "h1": "Vzdělání",

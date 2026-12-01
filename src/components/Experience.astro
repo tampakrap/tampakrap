@@ -1,7 +1,21 @@
 ---
+import Timeline from "./Timeline.astro";
 interface Props {
     data: {
-        experience: {h1: string; p: string[]};
+        experience: {
+            h1: string;
+            p: string[];
+            timeline: {
+                h1: string;
+                details: {
+                    period: string;
+                    companyName: string;
+                    companyLink: string;
+                    title: string;
+                    description: string;
+                }[];
+            };
+        };
         education: {h1: string; p: string[]};
         skills: {h1: string; items: {category: string; skills: string[]}[]};
     };
@@ -15,6 +29,7 @@ const {data} = Astro.props;
         {data.experience.p.map((text) => (
             <p>{text}</p>
         ))}
+        <Timeline data={data} />
         <h1>{data.skills.h1}</h1>
         <div class="skills-grid">
             {data.skills.items.map((group) => (

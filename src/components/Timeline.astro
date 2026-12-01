@@ -1,0 +1,43 @@
+---
+interface Props {
+    data: {
+        experience: {
+            timeline: {
+                h1: string;
+                details: {
+                    period: string;
+                    companyName: string;
+                    companyLink: string;
+                    title: string;
+                    description: string;
+                }[];
+            };
+        };
+    };
+}
+
+const {data} = Astro.props;
+---
+
+<div class="container">
+    <h1>{data.experience.timeline.h1}</h1>
+    <ol class="timeline">
+        {data.experience.timeline.details.map((item) => (
+            <li class="timeline-item">
+                <div class="timeline-head">
+                    <span class="timeline-title">{item.title}</span>
+                    <a
+                        class="timeline-company"
+                        href={item.companyLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        {item.companyName}
+                    </a>
+                </div>
+                <span class="timeline-period">{item.period}</span>
+                <p class="timeline-desc">{item.description}</p>
+            </li>
+        ))}
+    </ol>
+</div>
