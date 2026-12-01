@@ -4,7 +4,24 @@
    ========================================================================== */
 
 :root {
-    /* Core greyscale palette */
+    /* Shared, theme-independent tokens */
+    --radius: 10px;
+    --radius-lg: 16px;
+    --maxw: 900px;
+    --nav-h: 64px;
+    --transition: 180ms ease;
+
+    /* Metallic "chrome" accent, lifted from the VK badge — reads well on
+       both dark and light backgrounds, so it stays constant. */
+    --chrome: linear-gradient(135deg, #f4f4f4 0%, #b8b8b8 35%, #8a8a8a 60%, #d6d6d6 100%);
+    --chrome-ring: linear-gradient(145deg, #e8e8e8, #4a4a4a 45%, #1a1a1a 55%, #c4c4c4);
+    /* Text that sits on top of the chrome accent */
+    --on-chrome: #0a0a0a;
+}
+
+/* Dark theme (default) — the black & greyscale look */
+:root,
+:root[data-theme="dark"] {
     --color-bg: #0a0a0a;
     --color-bg-alt: #111111;
     --color-surface: #161616;
@@ -13,20 +30,34 @@
     --color-border-strong: #3a3a3a;
 
     --color-text: #ededed;
+    --color-text-strong: #ffffff;
     --color-text-muted: #a0a0a0;
     --color-text-dim: #6e6e6e;
 
-    /* Metallic "chrome" accent, lifted from the VK badge */
-    --chrome: linear-gradient(135deg, #f4f4f4 0%, #b8b8b8 35%, #8a8a8a 60%, #d6d6d6 100%);
-    --chrome-ring: linear-gradient(145deg, #e8e8e8, #4a4a4a 45%, #1a1a1a 55%, #c4c4c4);
-
-    --radius: 10px;
-    --radius-lg: 16px;
-    --maxw: 900px;
-    --nav-h: 64px;
-
+    --body-gradient: linear-gradient(180deg, #0c0c0c 0%, #080808 100%);
+    --body-glow: radial-gradient(900px 500px at 50% -10%, rgba(255, 255, 255, 0.05), transparent 70%);
+    --header-bg: rgba(10, 10, 10, 0.72);
     --shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
-    --transition: 180ms ease;
+}
+
+/* Light theme — a clean white & greyscale inversion */
+:root[data-theme="light"] {
+    --color-bg: #f5f5f5;
+    --color-bg-alt: #ececec;
+    --color-surface: #ffffff;
+    --color-surface-hover: #f0f0f0;
+    --color-border: #dcdcdc;
+    --color-border-strong: #bdbdbd;
+
+    --color-text: #1a1a1a;
+    --color-text-strong: #000000;
+    --color-text-muted: #555555;
+    --color-text-dim: #888888;
+
+    --body-gradient: linear-gradient(180deg, #f7f7f7 0%, #ededed 100%);
+    --body-glow: radial-gradient(900px 500px at 50% -10%, rgba(0, 0, 0, 0.04), transparent 70%);
+    --header-bg: rgba(245, 245, 245, 0.72);
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -56,14 +87,13 @@ textarea {
 body {
     margin: 0;
     background-color: var(--color-bg);
-    background-image:
-        radial-gradient(900px 500px at 50% -10%, rgba(255, 255, 255, 0.05), transparent 70%),
-        linear-gradient(180deg, #0c0c0c 0%, #080808 100%);
+    background-image: var(--body-glow), var(--body-gradient);
     background-attachment: fixed;
     color: var(--color-text);
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    transition: background-color var(--transition), color var(--transition);
 }
 
 img {
@@ -78,7 +108,7 @@ a {
 }
 
 a:hover {
-    color: #ffffff;
+    color: var(--color-text-strong);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -150,7 +180,7 @@ p {
     align-items: center;
     gap: 24px;
     padding: 0 24px;
-    background: rgba(10, 10, 10, 0.72);
+    background: var(--header-bg);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--color-border);
@@ -189,7 +219,7 @@ p {
 }
 
 .site-nav a:hover {
-    color: #fff;
+    color: var(--color-text-strong);
     background-color: var(--color-surface-hover);
 }
 
@@ -218,12 +248,61 @@ p {
 }
 
 .language-selector a:hover {
-    color: #fff;
+    color: var(--color-text-strong);
 }
 
 .language-selector a.active {
-    color: #0a0a0a;
+    color: var(--on-chrome);
     background: var(--chrome);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Theme toggle                                                               */
+/* -------------------------------------------------------------------------- */
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    padding: 0;
+    color: var(--color-text-muted);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: color var(--transition), background-color var(--transition),
+        border-color var(--transition);
+}
+
+.theme-toggle:hover {
+    color: var(--color-text-strong);
+    border-color: var(--color-border-strong);
+}
+
+.theme-toggle svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+/* Show the sun in dark mode (click → go light), the moon in light mode. */
+.theme-toggle .icon-moon {
+    display: none;
+}
+
+.theme-toggle .icon-sun {
+    display: block;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-sun {
+    display: none;
+}
+
+:root[data-theme="light"] .theme-toggle .icon-moon {
+    display: block;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -332,7 +411,7 @@ p {
 }
 
 .skill-tags li:hover {
-    color: #fff;
+    color: var(--color-text-strong);
     border-color: var(--color-border-strong);
 }
 
@@ -361,7 +440,7 @@ p {
 }
 
 .social-links a:hover {
-    color: #0a0a0a;
+    color: var(--on-chrome);
     background: var(--chrome);
     border-color: transparent;
     transform: translateY(-3px);

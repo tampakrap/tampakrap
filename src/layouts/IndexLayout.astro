@@ -12,6 +12,21 @@ const {data} = Astro.props;
 
 <html lang={currentLocale}>
     <head>
+        <script is:inline>
+            // Set the theme before first paint to avoid a flash of the wrong colours.
+            (() => {
+                let theme;
+                try {
+                    theme = localStorage.getItem("theme");
+                } catch (e) {}
+                if (theme !== "light" && theme !== "dark") {
+                    theme = window.matchMedia("(prefers-color-scheme: light)").matches
+                        ? "light"
+                        : "dark";
+                }
+                document.documentElement.dataset.theme = theme;
+            })();
+        </script>
         <meta charset="utf-8" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
