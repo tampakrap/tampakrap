@@ -12,6 +12,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.13",
+    "astro-icon": "^1.2.0",
+    "font-awesome": "^4.7.0"
   }
 }

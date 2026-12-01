@@ -1,7 +1,31 @@
 ---
+import "font-awesome/css/font-awesome.min.css";
 const {data} = Astro.props;
 ---
 
 <section id="contact">
-    <body>{data.contact}</body>
+    <body>
+        <h1>{data.contact}</h1>
+        <div class="social-links">
+            <!-- Email -->
+            <a href="mailto:varsamisk@hotmail.com" aria-label="Email">
+                <i class="fa fa-envelope fa-2x" aria-hidden="true"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+                href="https://linkedin.com/in/karavarsamis"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+            >
+                <i class="fa fa-linkedin-square fa-2x" aria-hidden="true"></i>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/varsamis" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa fa-github fa-2x" aria-hidden="true"></i>
+            </a>
+        </div>
+    </body>
 </section>

@@ -2,10 +2,114 @@
     "name": "Varsamis Karavarsamis",
     "role": "AI Platform Engineer",
     "intro": "Vítejte na mém osobním webu.",
-    "about": "O mně",
-    "experience": "Pracovní zkušenosti",
-    "education": "Vzdělání",
-    "skills": "Dovednosti",
+    "about": {
+        "h1": "O mně",
+        "p": [
+            "Jsem počítačový inženýr s vášní pro budování spolehlivých systémů a řešení praktických problémů pomocí softwaru. Pocházím ze Soluně v Řecku, kde jsem vystudoval informatiku. Od roku 2014 žiji v Praze, která se stala mým profesním zázemím i domovem pro mou rodinu.",
+            "Považuji se za generalistu s hloubkou — někoho, kdo rád pracuje s detaily architektury systémů, ale zároveň chápe širší souvislosti. Moje práce zahrnuje vývoj softwaru, automatizaci infrastruktury, návrh systémů, DevOps a cloud-native technologie. Pracoval jsem ve velkých firmách jako Amazon a Medallia, kde jsem vedl projekty s dopadem na globální týmy. Od června 2025 pokračuji jako Platform Engineer ve společnosti SUSE Linux.",
+            "Věřím ve spolupráci, jednoduchost a neustálé učení. Rád pracuji v prostředí, kde se cení jasnost, odpovědnost a dobré inženýrské návyky. Nejlépe se cítím při řešení složitých technických problémů, které vyžadují promyšlený návrh a čistou implementaci — ať už jde o nasazení infrastruktury ve velkém měřítku nebo vývoj nástrojů pro zefektivnění týmové práce.",
+            "Mimo práci jsem praktický člověk. Baví mě zahradničení, vaření a čas strávený s dcerou. Ať už ladím kód nebo pěstuji rajčata, mám rád ten proces pozorování, jak se věci postupně zlepšují."
+        ]
+    },
+    "experience": {
+        "h1": "Zkušenosti",
+        "p": [
+            "Během téměř dvou desetiletí v IT jsem prošel celým technologickým stackem — od hardwarové podpory a správy databází až po budování moderní infrastruktury, škálovatelných API a automatizačních frameworků. Svou kariéru jsem zahájil v Řecku, kde jsem zastával řadu rolí jako IT manažer, lektor programování a systémový administrátor.",
+            "V roce 2014 jsem nastoupil do společnosti Amazon v Praze jako první technický zaměstnanec v regionu. Během následujících osmi let jsem se podílel na systémech podporujících rozsáhlou síť distribučních center Amazonu, se zaměřením na síťovou automatizaci, správu konfigurací a infrastrukturní nástroje. Vedl jsem také více než 100 pohovorů a mentoroval inženýry napříč týmy i časovými pásmy.",
+            "Ve společnosti Medallia jsem převzal vedoucí roli v oblasti Site Reliability Engineeringu. Navrhoval a vyvíjel jsem automatizační řešení, která nahradila manuální, neškálovatelné procesy, a pomáhal zavádět inteligentní alerting a samoopravné systémy, jež ušetřily tisíce hodin práce. Má práce ovlivnila týmy napříč celou organizací a často jsem stál v čele zavádění agilních postupů od samých základů.",
+            "Od června 2025 do října 2026 jsem pokračoval ve své dráze v SUSE Linux jako Platform Engineer se zaměřením na open-source infrastrukturu, Kubernetes a nasazování založené na GitOps. Mezi mé hlavní silné stránky patřil vývoj v Pythonu, DevOps nástroje, cloud-native architektura a budování spolehlivých, škálovatelných systémů.",
+            "Od listopadu 2026 jsem v SUSE Linux přešel na pozici AI Platform Engineer, kde navrhuji a implementuji on-premises AI infrastrukturu. Zaměřuji se na nasazování víceprostředových automatizačních řešení n8n (dev, staging, prod), správu inferenčních instancí vLLM a architekturu systémů potřebných pro interní hostování našich vlastních modelů."
+        ]
+    },
+    "education": {
+        "h1": "Vzdělání",
+        "p": [
+            "In 2014, I earned my Bachelor of Science in Computer Science from the International Hellenic University in Kavala, Greece. My studies built a solid theoretical and practical foundation in software engineering, algorithms, networking, and systems architecture—principles that have guided my work across the entire IT stack ever since."
+        ]
+    },
+    "skills": {
+        "h1": "Dovednosti",
+        "items": [
+            {
+                "category": "AI a automatizační platformy",
+                "skills": [
+                    "vLLM",
+                    "On-Premises hostování LLM",
+                    "Model Serving & Inference",
+                    "n8n (Dev/Staging/Prod)",
+                    "Událostmi řízená automatizace",
+                    "Samoopravné systémy"
+                ]
+            },
+            {
+                "category": "Cloud-Native, Kubernetes a GitOps",
+                "skills": [
+                    "Kubernetes",
+                    "Rancher",
+                    "RKE2",
+                    "Harvester",
+                    "Kubewarden",
+                    "Fleet",
+                    "ArgoCD",
+                    "ArgoWorkflows",
+                    "ArgoEvents",
+                    "Helm",
+                    "Kustomize",
+                    "Longhorn",
+                    "NetApp",
+                    "Pure Storage",
+                    "Akamai",
+                    "Fastly"
+                ]
+            },
+            {
+                "category": "Infrastructure as Code a Cloud",
+                "skills": [
+                    "Terraform",
+                    "AWS CDK",
+                    "CloudFormation",
+                    "AWS (Lambda, S3, SQS, DynamoDB)",
+                    "GCP",
+                    "Microsoft Azure",
+                    "Oracle Cloud (OCI)"
+                ]
+            },
+            {
+                "category": "Programování, CI/CD a observabilita",
+                "skills": [
+                    "Python",
+                    "Go (GoLang)",
+                    "Bash",
+                    "PowerShell",
+                    "JavaScript / React",
+                    "GitLab CI/CD",
+                    "Jenkins",
+                    "Git",
+                    "Unit a integrační testování",
+                    "OpenTelemetry (OTEL)",
+                    "SUSE Observability",
+                    "Prometheus",
+                    "Grafana",
+                    "ELK Stack"
+                ]
+            },
+            {
+                "category": "Bezpečnost, správa identit a technické vedení",
+                "skills": [
+                    "Keycloak",
+                    "Okta",
+                    "OAuth 2.0",
+                    "SAML",
+                    "Active Directory",
+                    "LDAP",
+                    "Site Reliability Engineering (SRE)",
+                    "Agile (Scrum, Kanban)",
+                    "Technický mentoring",
+                    "Mezitýmová spolupráce a dodávky"
+                ]
+            }
+        ]
+    },
     "contact": "Kontakt",
     "downloadCV": "Stáhnout životopis",
     "links": {

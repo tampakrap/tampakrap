@@ -1,7 +1,10 @@
 ---
+import Avatar from "./Avatar.astro";
+
 const {data} = Astro.props;
 ---
 
 <section id="home">
     <body>{data.name}</body>
+    <Avatar />
 </section>

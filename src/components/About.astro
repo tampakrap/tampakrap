@@ -1,7 +1,18 @@
 ---
+interface Props {
+    data: {
+        about: {h1: string; p: string[]};
+    };
+}
+
 const {data} = Astro.props;
 ---
 
 <section id="about">
-    <body>{data.about}</body>
+    <body>
+        <h1>{data.about.h1}</h1>
+        {data.about.p.map((text) => (
+            <p>{text}</p>
+        ))}
+    </body>
 </section>
