@@ -558,17 +558,59 @@ p {
         padding: 64px 18px;
     }
 
+    /* Two-row header: brand + controls on top, nav links below. */
     .site-header {
-        gap: 12px;
-        padding: 0 14px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 10px 12px;
+        padding: 10px 14px;
+    }
+
+    .site-header .brand {
+        order: 1;
+        margin-right: auto;
+    }
+
+    .theme-toggle {
+        order: 2;
+    }
+
+    .language-selector {
+        order: 3;
     }
 
     .site-nav {
-        gap: 0;
+        order: 4;
+        flex-basis: 100%;
+        gap: 2px;
+        justify-content: center;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
     }
 
     .site-nav a {
-        padding: 8px 8px;
+        padding: 7px 10px;
         font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    /* The header is taller now, so keep anchored sections clear of it. */
+    html {
+        scroll-padding-top: 108px;
+    }
+
+    #home {
+        min-height: auto;
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .avatar {
+        width: 150px;
+        height: 150px;
+    }
+
+    h1 {
+        overflow-wrap: break-word;
     }
 }
