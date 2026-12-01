@@ -1,10 +1,10 @@
 ---
-import LangSelector from "../components/LangSelector.astro";
 import Navbar from "../components/Navbar.astro";
 import Home from "../components/Home.astro";
 import Experience from "../components/Experience.astro";
 import About from "../components/About.astro";
 import Contact from "../components/Contact.astro";
+import MyFooter from "../components/MyFooter.astro";
 
 const currentLocale = Astro.currentLocale ?? "en";
 const {data} = Astro.props;
@@ -25,4 +25,5 @@ const {data} = Astro.props;
     <About data={data} />
     <Experience data={data} />
     <Contact data={data} />
+    <MyFooter />
 </html>
